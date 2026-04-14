@@ -1,0 +1,61 @@
+* {
+  background-color: cadetblue;
+}
+
+header {
+  text-align: center;
+  color: maroon;
+  background-color: lightcoral;
+  margin: 20px 300px;
+  padding: 1px;
+  border-radius: 10px;
+  border-color: darkcyan;
+}
+
+#topblock {
+  background-color: lightcoral;
+  border-radius: 10px;
+}
+
+#intromessage {
+  background-color: lightsalmon;
+  color: midnightblue;
+}
+
+article {
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: large;
+  margin: 1em;
+  padding: 1em;
+  color: maroon;
+  width: 10em;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-top: auto;
+  border-radius: 15px;
+}
+
+.couch {
+  background-color: lightblue;
+}
+
+.table {
+  background-color: lightgreen;
+}
+
+.chair {
+  background-color: lightgoldenrodyellow;
+}
+
+#couchbutton {
+  background-color: goldenrod;
+}
+
+#tablebutton {
+  background-color: cornflowerblue;
+}
+
+#chairbutton {
+  background-color: chartreuse;
+}
